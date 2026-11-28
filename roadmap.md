@@ -1,4 +1,5 @@
 - [x] Build the start screen and 12-question quiz flow.
 - [x] Add editable question data and pure weighted scoring with tests.
 - [x] Build results, topic tips, calculation details, and retake.
-- [ ] Verify the browser flow, preview health, and commit the completed work.
+- [x] Verify the browser flow and preview health.
+- [ ] Commit the completed work.
