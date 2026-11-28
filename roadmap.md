@@ -2,4 +2,4 @@
 - [x] Add editable question data and pure weighted scoring with tests.
 - [x] Build results, topic tips, calculation details, and retake.
 - [x] Verify the browser flow and preview health.
-- [ ] Commit the completed work.
+- [x] Commit the completed work.
